@@ -1,0 +1,7 @@
+X (penyebab),Y (akibat),Min p-value,Signifikan 5%?,Arah Kausalitas
+Perturb. PDB,Inflasi,0.0043,✓ Ya,Perturb. PDB → Inflasi
+Suku Bunga,Inflasi,0.0005,✓ Ya,Suku Bunga → Inflasi
+Inflasi,Perturb. PDB,0.0394,✓ Ya,Inflasi → Perturb. PDB
+Suku Bunga,Perturb. PDB,0.0046,✓ Ya,Suku Bunga → Perturb. PDB
+Inflasi,Suku Bunga,0.1741,✗ Tidak,—
+Perturb. PDB,Suku Bunga,0.0563,✗ Tidak,—

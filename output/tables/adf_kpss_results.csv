@@ -1,0 +1,7 @@
+Variabel,Tingkat,ADF Statistik,ADF p-value,ADF 5% Kritis,ADF Stasioner?,KPSS Statistik,KPSS p-value,KPSS 5% Kritis,KPSS Stasioner?,Kesimpulan
+Inflasi (CPI YoY%),Level,-4.7676,0.0005,-3.4616,✓,0.0728,0.1,0.146,✓,Stasioner
+Inflasi (CPI YoY%),1st Diff,-8.828,0.0,-3.4583,✓,0.0361,0.1,0.146,✓,Stasioner
+Pertumbuhan PDB (%),Level,-3.227,0.0792,-3.4578,✗,0.0674,0.1,0.146,✓,Unit Root
+Pertumbuhan PDB (%),1st Diff,-9.9087,0.0,-3.4583,✓,0.0357,0.1,0.146,✓,Stasioner
+Suku Bunga BI Rate (%),Level,-4.2852,0.0033,-3.4593,✓,0.1232,0.0922,0.146,✓,Stasioner
+Suku Bunga BI Rate (%),1st Diff,-5.5084,0.0,-3.4583,✓,0.0425,0.1,0.146,✓,Stasioner

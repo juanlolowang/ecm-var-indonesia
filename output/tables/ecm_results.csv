@@ -1,0 +1,4 @@
+Variabel Dependen,α (Speed of Adj.),t-statistik,p-value,Signifikan 5%?,Half-life (kuartal),R² ECM
+Inflasi (CPI YoY%),-0.2182,-3.1547,0.0022,✓,2.82,0.3269
+Pertumbuhan PDB (%),-0.4883,-5.1541,0.0,✓,1.03,0.3376
+Suku Bunga BI Rate (%),-0.0872,-2.2232,0.0288,✓,7.6,0.4056

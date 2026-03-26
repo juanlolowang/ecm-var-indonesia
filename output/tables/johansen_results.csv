@@ -1,0 +1,4 @@
+H0_rank_leq,trace_stat,trace_crit_95,trace_tolak_H0,maxeig_stat,maxeig_crit_95,maxeig_tolak_H0
+0,62.6467,35.0116,True,26.845,24.2522,True
+1,35.8017,18.3985,True,20.0072,17.1481,True
+2,15.7945,3.8415,True,15.7945,3.8415,True
